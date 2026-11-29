@@ -8,6 +8,8 @@ Left 4 Dead 2에서 직접 호스트하는 로컬 협동 로비 정원을 2~8명
 > 지원 범위는 호스트의 동의를 받은 친구 전용 또는 비공개 로컬 협동 로비입니다. 게임과 서버의 이용 규칙을 따라 주세요.  
 > 이 DLL은 게임 실행 중 동작을 변경합니다. 사용에 따른 게임·서버 이용 제한이나 계정 정지 가능성을 고려해 본인의 판단으로 사용해 주세요. 관련 법률이 허용하는 범위에서 제작자는 이러한 제재에 대해 책임지지 않습니다.
 
+**[0.1.0-test 설치 ZIP 다운로드 (DLL·UI VPK 포함)](https://github.com/Hu-Myo/L4D2-Outbreak-Experience-Extended-Lobby-Slots-Neko/releases/download/v0.1.0-test/L4D2-Outbreak-Experience-Extended-Lobby-Slots-Neko_0.1.0-test.zip)**
+
 ## 설치와 사용
 
 1. Left4Neko 2.51.0을 설치하고 게임을 종료합니다. [NekoShaders & L4N](https://steamcommunity.com/sharedfiles/filedetails/?id=3558049615)

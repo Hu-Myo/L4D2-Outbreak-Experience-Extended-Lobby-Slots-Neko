@@ -8,6 +8,8 @@ Resize a locally hosted Left 4 Dead 2 co-op lobby to two through eight slots. Pl
 > This add-on supports friends-only or private local co-op lobbies with the host's consent. Follow the rules of the game and any server you use.  
 > This DLL modifies the game at runtime. Use it at your discretion and be aware that game or server restrictions and account bans are possible. To the extent permitted by law, the author accepts no responsibility for such penalties.
 
+**[Download 0.1.0-test (DLL and UI VPK)](https://github.com/Hu-Myo/L4D2-Outbreak-Experience-Extended-Lobby-Slots-Neko/releases/download/v0.1.0-test/L4D2-Outbreak-Experience-Extended-Lobby-Slots-Neko_0.1.0-test.zip)**
+
 ## Install and use
 
 1. Install Left4Neko 2.51.0 and close the game. [NekoShaders & L4N](https://steamcommunity.com/sharedfiles/filedetails/?id=3558049615)
