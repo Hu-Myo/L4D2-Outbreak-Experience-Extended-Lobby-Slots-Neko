@@ -10,11 +10,6 @@ Resize a locally hosted Left 4 Dead 2 co-op lobby to two through eight slots. Pl
 
 **[Download the 0.1.0-test.1 installation ZIP](https://github.com/Hu-Myo/L4D2-Outbreak-Experience-Extended-Lobby-Slots-Neko/releases/download/v0.1.0-test.1/L4D2-Outbreak-Experience-Extended-Lobby-Slots-Neko_0.1.0-test.1.zip)**
 
-> [!WARNING]
-> **Upgrading from the original ZIP**
->
-> If you previously added `Game neko_extended_lobby` to `left4dead2/gameinfo.txt`, remove that entry when switching to this package so the game loads a single copy of the lobby UI. For a fresh install, the add-ons folder handles the VPK and you can skip the `gameinfo.txt` edit.
-
 ## Install and use
 
 1. Install Left4Neko 2.51.0 and close the game. [NekoShaders & L4N](https://steamcommunity.com/sharedfiles/filedetails/?id=3558049615)

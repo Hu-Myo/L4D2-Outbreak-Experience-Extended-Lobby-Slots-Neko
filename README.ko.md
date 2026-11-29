@@ -10,11 +10,6 @@ Left 4 Dead 2에서 직접 호스트하는 로컬 협동 로비 정원을 2~8명
 
 **[0.1.0-test.1 설치 ZIP 다운로드](https://github.com/Hu-Myo/L4D2-Outbreak-Experience-Extended-Lobby-Slots-Neko/releases/download/v0.1.0-test.1/L4D2-Outbreak-Experience-Extended-Lobby-Slots-Neko_0.1.0-test.1.zip)**
 
-> [!WARNING]
-> **이전 설치 방식에서 바꿀 때**
->
-> 이전 ZIP을 설치하면서 `left4dead2/gameinfo.txt`에 `Game neko_extended_lobby`를 추가했다면, 새 ZIP으로 바꿀 때 그 줄을 제거해 UI VPK가 한 번만 불러와지도록 하세요. 처음 설치한다면 `addons`에서 VPK를 불러오므로 `gameinfo.txt` 수정은 건너뛰면 됩니다.
-
 ## 설치와 사용
 
 1. Left4Neko 2.51.0을 설치하고 게임을 종료합니다. [NekoShaders & L4N](https://steamcommunity.com/sharedfiles/filedetails/?id=3558049615)
