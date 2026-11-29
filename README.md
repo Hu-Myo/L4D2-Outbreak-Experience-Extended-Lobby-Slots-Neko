@@ -22,7 +22,7 @@ The add-on places its controls in the active lobby layout and uses its own VPK r
 > **Lobby menu compatibility**  
 > Lobby menu mods that change the structure of lobby panels or buttons are unsupported. Extended lobby controls may overlap or fail to appear with those mods.
 
-**Starting with five or more survivors requires Local Co-op Slots 0.1.15-test or later on the host.** The lobby can show five or more slots on its own. Local Co-op Slots applies that capacity and the selected survivors to the actual local server. Replace the previous combined DLL before using the standalone extended lobby. [Local Co-op Slots](https://github.com/Hu-Myo/L4D2-Outbreak-Experience-Local-Coop-Slots-Neko)
+**A local server with 2–3 or 5–8 survivor slots requires Local Co-op Slots 0.1.15-test or later on the host.** This limit counts players and bots together. Local Co-op Slots also applies the lobby's character assignments in the campaign. Replace the previous combined DLL before using the standalone extended lobby. [Local Co-op Slots](https://github.com/Hu-Myo/L4D2-Outbreak-Experience-Local-Coop-Slots-Neko)
 
 For campaigns with six or more survivors including yourself, install [Extra Survivor HUD](https://github.com/Hu-Myo/L4D2-Outbreak-Experience-HUD-Neko/blob/main/README.md) on each client that should display the additional teammate cards.
 
