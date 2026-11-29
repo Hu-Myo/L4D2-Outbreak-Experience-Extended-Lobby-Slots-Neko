@@ -24,7 +24,7 @@ Left 4 Dead 2에서 직접 호스트하는 로컬 협동 로비 정원을 2~8명
 
 로딩 후 정원과 생존자 배정을 실제 게임에 적용하려면 호스트가 별도 배포되는 로컬 협동 인원수 모드 0.1.15-test 이상을 함께 설치합니다. 이전 통합형 DLL을 사용 중이라면 먼저 해당 버전으로 교체합니다. [로컬 협동 인원수 모드](https://github.com/Hu-Myo/L4D2-Outbreak-Experience-Local-Coop-Slots-Neko)
 
-생존자 6명 이상으로 플레이할 때 추가 팀원의 체력 카드를 보려면, 카드를 보고 싶은 플레이어가 [추가 생존자 HUD](https://github.com/Hu-Myo/L4D2-Outbreak-Experience-HUD-Neko/releases/latest)도 설치하세요.
+본인 포함 생존자 6명 이상으로 플레이할 때 추가 팀원의 체력 카드를 보려면, 카드를 보고 싶은 플레이어가 [추가 생존자 HUD](https://github.com/Hu-Myo/L4D2-Outbreak-Experience-HUD-Neko/releases/latest)도 설치하세요.
 
 실행 로그는 `left4dead2/neko/extended_lobby_slots.log`에 저장됩니다.
 
