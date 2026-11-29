@@ -22,9 +22,9 @@ Left 4 Dead 2에서 직접 호스트하는 로컬 협동 로비 정원을 2~8명
 > **로비 메뉴 호환성 경고**  
 > 로비 화면의 패널이나 버튼 구조를 바꾸는 메뉴 모드는 호환을 지원하지 않습니다. 함께 사용하면 확장 로비 버튼이 겹치거나 표시되지 않을 수 있습니다.
 
-로딩 후 정원과 생존자 배정을 실제 게임에 적용하려면 호스트가 별도 배포되는 로컬 협동 인원수 모드 0.1.15-test 이상을 함께 설치합니다. 이전 통합형 DLL을 사용 중이라면 먼저 해당 버전으로 교체합니다. [로컬 협동 인원수 모드](https://github.com/Hu-Myo/L4D2-Outbreak-Experience-Local-Coop-Slots-Neko)
+**실제 로컬 서버를 생존자 5명 이상으로 열려면 호스트가 로컬 협동 인원수 수정 모드 0.1.15-test 이상을 설치해야 합니다.** 확장 로비에 5석 이상을 표시할 수 있어도, 실제 맵에 그 정원과 캐릭터 배정을 적용하는 건 인원수 모드입니다. 이전 통합형 DLL을 사용 중이라면 먼저 해당 버전으로 교체합니다. [로컬 협동 인원수 모드](https://github.com/Hu-Myo/L4D2-Outbreak-Experience-Local-Coop-Slots-Neko)
 
-본인 포함 생존자 6명 이상으로 플레이할 때 추가 팀원의 체력 카드를 보려면, 카드를 보고 싶은 플레이어가 [추가 생존자 HUD](https://github.com/Hu-Myo/L4D2-Outbreak-Experience-HUD-Neko/releases/latest)도 설치하세요.
+본인 포함 생존자 6명 이상으로 플레이할 때 추가 팀원의 체력 카드를 보려면, 카드를 보고 싶은 플레이어가 [추가 생존자 HUD](https://github.com/Hu-Myo/L4D2-Outbreak-Experience-HUD-Neko/blob/main/README.ko.md)도 설치하세요.
 
 실행 로그는 `left4dead2/neko/extended_lobby_slots.log`에 저장됩니다.
 
