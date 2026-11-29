@@ -13,12 +13,14 @@ Left 4 Dead 2에서 직접 호스트하는 로컬 협동 로비 정원을 2~8명
 > [!WARNING]
 > **설치 경고**
 >
-> ZIP을 푼 뒤 `left4dead2/gameinfo.txt`의 기존 `SearchPaths` 블록 끝에 `Game neko_extended_lobby`를 추가하세요. 게임에서 확장 로비 UI를 불러오는 데 필요한 설정입니다.
+> ZIP의 폴더 구조를 그대로 쓸 때는 `left4dead2/gameinfo.txt`의 기존 `SearchPaths` 블록 끝에 `Game neko_extended_lobby`를 추가하세요. 아래의 `addons` 방식으로 UI VPK를 활성화했다면 `gameinfo.txt` 수정은 건너뛰면 됩니다.
 
 ## 설치와 사용
 
 1. Left4Neko 2.51.0을 설치하고 게임을 종료합니다. [NekoShaders & L4N](https://steamcommunity.com/sharedfiles/filedetails/?id=3558049615)
-2. `left4dead2.exe`가 있는 게임 폴더에 릴리스 ZIP을 풉니다. `left4dead2/gameinfo.txt`의 기존 `SearchPaths` 블록 끝에 `Game neko_extended_lobby`를 추가합니다.
+2. `left4dead2.exe`가 있는 게임 폴더에 ZIP을 풉니다. 다음 두 가지 중 하나로 UI VPK를 불러옵니다.
+   - **ZIP 기본 폴더 방식** — `neko_extended_lobby/pak01_dir.vpk`를 그대로 두고 위의 설치 경고에 따라 `gameinfo.txt`를 설정합니다.
+   - **애드온 폴더 방식** — `neko_extended_lobby/pak01_dir.vpk`를 `left4dead2/addons/NekoExtendedLobbySlots_UI.vpk`로 복사하고 로비를 열기 전에 해당 애드온을 활성화합니다.
 3. **로컬 서버**를 선택하고 접근 권한을 **친구 전용** 또는 **비공개**로 설정한 협동 로비를 만듭니다. 캠페인 설정에서 **확장 로비**를 켭니다.
 4. 로비 명단 옆 **−**, **+** 버튼으로 정원을 변경합니다. 정원은 호스트가 조정합니다. 플러그인을 설치한 참가자도 늘어난 슬롯을 보고 캐릭터를 선택할 수 있습니다.
 

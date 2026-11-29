@@ -13,12 +13,14 @@ Resize a locally hosted Left 4 Dead 2 co-op lobby to two through eight slots. Pl
 > [!WARNING]
 > **Required installation step**
 >
-> After extracting the ZIP, add `Game neko_extended_lobby` at the end of the existing `SearchPaths` block in `left4dead2/gameinfo.txt`. The game needs this entry to load the extended lobby UI.
+> When you use the ZIP's default folder layout, add `Game neko_extended_lobby` at the end of the existing `SearchPaths` block in `left4dead2/gameinfo.txt`. If you enable the UI VPK as an add-on with the second option below, skip the `gameinfo.txt` edit.
 
 ## Install and use
 
 1. Install Left4Neko 2.51.0 and close the game. [NekoShaders & L4N](https://steamcommunity.com/sharedfiles/filedetails/?id=3558049615)
-2. Extract the release ZIP into the game folder that contains `left4dead2.exe`. In `left4dead2/gameinfo.txt`, add `Game neko_extended_lobby` at the end of the existing `SearchPaths` block.
+2. Extract the ZIP into the game folder that contains `left4dead2.exe`. Choose one way to load the UI VPK.
+   - **Default ZIP layout** — Keep `neko_extended_lobby/pak01_dir.vpk` in place and follow the installation warning above.
+   - **Add-ons folder** — Copy `neko_extended_lobby/pak01_dir.vpk` to `left4dead2/addons/NekoExtendedLobbySlots_UI.vpk` and enable it as an add-on before opening the lobby.
 3. Create a co-op lobby with **Local Server** and **Friends Only** or **Private** access. Turn on **Extended Lobby** in the campaign settings.
 4. Use **−** and **+** beside the roster to resize the room. The host can change the capacity. Guests with the add-on can see the updated slots and choose a character.
 
