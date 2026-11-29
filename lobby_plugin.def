@@ -1,0 +1,4 @@
+LIBRARY NekoExtendedLobbySlots
+EXPORTS
+    GetL4NPluginInstance
+    NekoConsumeLobbyLaunchV1
