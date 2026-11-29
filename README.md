@@ -24,6 +24,8 @@ The add-on places its controls in the active lobby layout and uses its own VPK r
 
 Install the standalone local co-op slots plugin, version 0.1.15-test or later, on the host to apply the selected capacity and survivor assignments after loading. Replace the previous combined DLL before using the standalone extended lobby. [Local Co-op Slots](https://github.com/Hu-Myo/L4D2-Outbreak-Experience-Local-Coop-Slots-Neko)
 
+For campaigns with six or more survivors, install [Extra Survivor HUD](https://github.com/Hu-Myo/L4D2-Outbreak-Experience-HUD-Neko/releases/latest) on each client that should display the additional teammate cards.
+
 The runtime log is `left4dead2/neko/extended_lobby_slots.log`.
 
 ## Build and verify
