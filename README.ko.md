@@ -8,23 +8,24 @@ Left 4 Dead 2에서 직접 호스트하는 로컬 협동 로비 정원을 2~8명
 > 지원 범위는 호스트의 동의를 받은 친구 전용 또는 비공개 로컬 협동 로비입니다. 게임과 서버의 이용 규칙을 따라 주세요.  
 > 이 DLL은 게임 실행 중 동작을 변경합니다. 사용에 따른 게임·서버 이용 제한이나 계정 정지 가능성을 고려해 본인의 판단으로 사용해 주세요. 관련 법률이 허용하는 범위에서 제작자는 이러한 제재에 대해 책임지지 않습니다.
 
-**[0.1.0-test 설치 ZIP 다운로드 (DLL·UI VPK 포함)](https://github.com/Hu-Myo/L4D2-Outbreak-Experience-Extended-Lobby-Slots-Neko/releases/download/v0.1.0-test/L4D2-Outbreak-Experience-Extended-Lobby-Slots-Neko_0.1.0-test.zip)**
+**[0.1.0-test.1 설치 ZIP 다운로드](https://github.com/Hu-Myo/L4D2-Outbreak-Experience-Extended-Lobby-Slots-Neko/releases/download/v0.1.0-test.1/L4D2-Outbreak-Experience-Extended-Lobby-Slots-Neko_0.1.0-test.1.zip)**
 
 > [!WARNING]
-> **설치 경고**
+> **이전 설치 방식에서 바꿀 때**
 >
-> ZIP의 폴더 구조를 그대로 쓸 때는 `left4dead2/gameinfo.txt`의 기존 `SearchPaths` 블록 끝에 `Game neko_extended_lobby`를 추가하세요. 아래의 `addons` 방식으로 UI VPK를 활성화했다면 `gameinfo.txt` 수정은 건너뛰면 됩니다.
+> 이전 ZIP을 설치하면서 `left4dead2/gameinfo.txt`에 `Game neko_extended_lobby`를 추가했다면, 새 ZIP으로 바꿀 때 그 줄을 제거해 UI VPK가 한 번만 불러와지도록 하세요. 처음 설치한다면 `addons`에서 VPK를 불러오므로 `gameinfo.txt` 수정은 건너뛰면 됩니다.
 
 ## 설치와 사용
 
 1. Left4Neko 2.51.0을 설치하고 게임을 종료합니다. [NekoShaders & L4N](https://steamcommunity.com/sharedfiles/filedetails/?id=3558049615)
-2. `left4dead2.exe`가 있는 게임 폴더에 ZIP을 풉니다. 다음 두 가지 중 하나로 UI VPK를 불러옵니다.
-   - **ZIP 기본 폴더 방식** — `neko_extended_lobby/pak01_dir.vpk`를 그대로 두고 위의 설치 경고에 따라 `gameinfo.txt`를 설정합니다.
-   - **애드온 폴더 방식** — `neko_extended_lobby/pak01_dir.vpk`를 `left4dead2/addons/NekoExtendedLobbySlots_UI.vpk`로 복사하고 로비를 열기 전에 해당 애드온을 활성화합니다.
+2. `left4dead2.exe`가 있는 게임 폴더에 ZIP을 풉니다. DLL은 `bin/neko/plugins`에, UI VPK는 `left4dead2/addons/NekoExtendedLobbySlots_UI.vpk`에 들어갑니다. 로비를 열기 전에 게임 애드온 목록에서 **Neko Extended Lobby Slots UI**를 활성화합니다.
 3. **로컬 서버**를 선택하고 접근 권한을 **친구 전용** 또는 **비공개**로 설정한 협동 로비를 만듭니다. 캠페인 설정에서 **확장 로비**를 켭니다.
 4. 로비 명단 옆 **−**, **+** 버튼으로 정원을 변경합니다. 정원은 호스트가 조정합니다. 플러그인을 설치한 참가자도 늘어난 슬롯을 보고 캐릭터를 선택할 수 있습니다.
 
-현재 로비 화면에 확장 로비 컨트롤이 추가됩니다. 사용하는 로비 VPK에 따라 배경과 스타일은 달라질 수 있습니다. 확장 UI를 볼 플레이어는 각자 플러그인과 UI 파일을 설치합니다.
+확장 로비 컨트롤은 전용 UI 파일을 사용해 현재 로비 화면에 붙습니다. 다른 로비 애드온의 배경이나 스타일을 함께 쓸 수 있습니다. 확장 UI를 보려는 플레이어는 DLL을 설치하고 UI VPK를 활성화합니다.
+
+> **로비 메뉴 호환성 경고**  
+> 로비 화면의 패널이나 버튼 구조를 바꾸는 메뉴 모드는 호환을 지원하지 않습니다. 함께 사용하면 확장 로비 버튼이 겹치거나 표시되지 않을 수 있습니다.
 
 로딩 후 정원과 생존자 배정을 실제 게임에 적용하려면 호스트가 별도 배포되는 로컬 협동 인원수 모드 0.1.15-test 이상을 함께 설치합니다. 이전 통합형 DLL을 사용 중이라면 먼저 해당 버전으로 교체합니다. [로컬 협동 인원수 모드](https://github.com/Hu-Myo/L4D2-Outbreak-Experience-Local-Coop-Slots-Neko)
 
@@ -39,7 +40,7 @@ py ui/build_ui.py build/ui
 tests\verify.cmd
 ```
 
-UI 명령은 `build/ui/neko_extended_lobby/pak01_dir.vpk`를 생성합니다. `tests\verify.cmd`에 게임 폴더의 절대 경로를 전달하면 게임의 난수 기능을 사용하는 배정과 로비 연동도 검증합니다.
+UI 명령은 `build/ui/left4dead2/addons/NekoExtendedLobbySlots_UI.vpk`를 생성합니다. `tests\verify.cmd`에 게임 폴더의 절대 경로를 전달하면 게임의 난수 기능을 사용하는 배정과 로비 연동도 검증합니다.
 
 ## 책임 범위
 

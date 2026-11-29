@@ -12,6 +12,16 @@ UI = "resource/ui/nekoextendedlobby"
 CREATE = f"{UI}/create.res"
 ROSTER = f"{UI}/roster.res"
 CHARACTERS = f"{UI}/characters.res"
+ADDON = Path("left4dead2", "addons", "NekoExtendedLobbySlots_UI.vpk")
+ADDON_INFO = b'''"AddonInfo"
+{
+    "addonSteamAppID" "550"
+    "addonTitle" "Neko Extended Lobby Slots UI"
+    "addonVersion" "1.0"
+    "addonAuthor" "Hu-Myo"
+    "addonDescription" "Lobby size controls and survivor selection for the Neko Extended Lobby plugin."
+}
+'''
 LANGUAGES = {
     "english": ("Extended lobby (Off)", "Extended lobby (On)", "Lobby slots"),
     "korean": ("확장 로비 (꺼짐)", "확장 로비 (켜짐)", "방 정원"),
@@ -110,17 +120,17 @@ def resources() -> dict[str, bytes]:
 
 def assemble() -> tuple[bytes, dict[str, bytes]]:
     entries = resources()
+    entries["addoninfo.txt"] = ADDON_INFO
     pack = write_vpk(entries)
     if read_vpk(pack) != entries:
-        raise ValueError("VPK does not reproduce the original UI resources")
+        raise ValueError("VPK does not reproduce the add-on resources")
     return pack, entries
 
 
 def build(output: Path) -> None:
     pack, entries = assemble()
-    mounted = output / "neko_extended_lobby"
-    mounted.mkdir(parents=True, exist_ok=True)
-    target = mounted / "pak01_dir.vpk"
+    target = output / ADDON
+    target.parent.mkdir(parents=True, exist_ok=True)
     target.write_bytes(pack)
     for name in entries:
         print(name)
