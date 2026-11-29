@@ -12,7 +12,7 @@ Left 4 Dead 2에서 직접 호스트하는 로컬 협동 로비 정원을 2~8명
 
 > **호스트 필수 설치**
 >
-> 로비에서 정한 생존자 정원과 캐릭터 배정을 실제 맵에 적용하려면 [로컬 협동 인원수 수정 모드](https://github.com/Hu-Myo/L4D2-Outbreak-Experience-Local-Coop-Slots-Neko/blob/main/README.ko.md) 0.1.15-test 이상을 설치해야 합니다. 2~3명 또는 5~8명 정원에는 사람과 봇이 모두 포함됩니다.
+> 로비에서 정한 생존자 정원과 캐릭터 배정을 실제 맵에 적용하려면 [로컬 협동 인원수 수정 모드](https://github.com/Hu-Myo/L4D2-Outbreak-Experience-Local-Coop-Slots-Neko/blob/main/README.ko.md) 0.1.15-test 이상을 설치해야 합니다. 2–3명 또는 5–8명 정원에는 사람과 봇이 모두 포함됩니다.
 
 ## 설치와 사용
 
