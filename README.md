@@ -10,6 +10,10 @@ Resize a locally hosted Left 4 Dead 2 co-op lobby to two through eight slots. Pl
 
 **[Download the 0.1.0-test.1 installation ZIP](https://github.com/Hu-Myo/L4D2-Outbreak-Experience-Extended-Lobby-Slots-Neko/releases/download/v0.1.0-test.1/L4D2-Outbreak-Experience-Extended-Lobby-Slots-Neko_0.1.0-test.1.zip)**
 
+> **Required on the host**
+>
+> Install [Local Co-op Slots](https://github.com/Hu-Myo/L4D2-Outbreak-Experience-Local-Coop-Slots-Neko/blob/main/README.md) 0.1.15-test or later to apply the lobby's survivor limit and character choices in the campaign. The survivor limit counts players and bots, including for 2–3 or 5–8 survivor games.
+
 ## Install and use
 
 1. Install Left4Neko 2.51.0 and close the game. [NekoShaders & L4N](https://steamcommunity.com/sharedfiles/filedetails/?id=3558049615)
@@ -22,7 +26,7 @@ The add-on places its controls in the active lobby layout and uses its own VPK r
 > **Lobby menu compatibility**  
 > Lobby menu mods that change the structure of lobby panels or buttons are unsupported. Extended lobby controls may overlap or fail to appear with those mods.
 
-**A local server with 2–3 or 5–8 survivor slots requires Local Co-op Slots 0.1.15-test or later on the host.** This limit counts players and bots together. Local Co-op Slots also applies the lobby's character assignments in the campaign. Replace the previous combined DLL before using the standalone extended lobby. [Local Co-op Slots](https://github.com/Hu-Myo/L4D2-Outbreak-Experience-Local-Coop-Slots-Neko)
+Replace the previous combined DLL before using the standalone extended lobby.
 
 For campaigns with six or more survivors including yourself, install [Extra Survivor HUD](https://github.com/Hu-Myo/L4D2-Outbreak-Experience-HUD-Neko/blob/main/README.md) on each client that should display the additional teammate cards.
 

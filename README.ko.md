@@ -10,6 +10,10 @@ Left 4 Dead 2에서 직접 호스트하는 로컬 협동 로비 정원을 2~8명
 
 **[0.1.0-test.1 설치 ZIP 다운로드](https://github.com/Hu-Myo/L4D2-Outbreak-Experience-Extended-Lobby-Slots-Neko/releases/download/v0.1.0-test.1/L4D2-Outbreak-Experience-Extended-Lobby-Slots-Neko_0.1.0-test.1.zip)**
 
+> **호스트 필수 설치**
+>
+> 로비에서 정한 생존자 정원과 캐릭터 배정을 실제 맵에 적용하려면 [로컬 협동 인원수 수정 모드](https://github.com/Hu-Myo/L4D2-Outbreak-Experience-Local-Coop-Slots-Neko/blob/main/README.ko.md) 0.1.15-test 이상을 설치해야 합니다. 2~3명 또는 5~8명 정원에는 사람과 봇이 모두 포함됩니다.
+
 ## 설치와 사용
 
 1. Left4Neko 2.51.0을 설치하고 게임을 종료합니다. [NekoShaders & L4N](https://steamcommunity.com/sharedfiles/filedetails/?id=3558049615)
@@ -22,7 +26,7 @@ Left 4 Dead 2에서 직접 호스트하는 로컬 협동 로비 정원을 2~8명
 > **로비 메뉴 호환성 경고**  
 > 로비 화면의 패널이나 버튼 구조를 바꾸는 메뉴 모드는 호환을 지원하지 않습니다. 함께 사용하면 확장 로비 버튼이 겹치거나 표시되지 않을 수 있습니다.
 
-**실제 로컬 서버의 생존자 정원을 2~3명 또는 5~8명으로 설정하려면 호스트가 로컬 협동 인원수 수정 모드 0.1.15-test 이상을 설치해야 합니다.** 이 정원에는 사람과 봇이 함께 포함됩니다. 인원수 모드는 로비에서 고른 캐릭터도 실제 맵에 적용합니다. 이전 통합형 DLL을 사용 중이라면 먼저 해당 버전으로 교체합니다. [로컬 협동 인원수 모드](https://github.com/Hu-Myo/L4D2-Outbreak-Experience-Local-Coop-Slots-Neko)
+이전 통합형 DLL을 사용 중이라면 먼저 해당 버전으로 교체합니다.
 
 본인 포함 생존자 6명 이상으로 플레이할 때 추가 팀원의 체력 카드를 보려면, 카드를 보고 싶은 플레이어가 [추가 생존자 HUD](https://github.com/Hu-Myo/L4D2-Outbreak-Experience-HUD-Neko/blob/main/README.ko.md)도 설치하세요.
 
